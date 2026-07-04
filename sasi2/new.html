@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>New Page</title>
+    </head>
+    <body>
+        <button onclick="handledClick()">Click Me</button>
+        <button onclick="handledClick()">prompt</button>
+        <button onclick="handledClick()">confirm</button>
+        <script>
+            function handledClick(){
+                alert('Button clicked');
+            }
+             function handledClick(){
+                let name=prompt('what is your name?');
+                alert('HELLO,'+name+'!');
+            }
+            function handledClick(){
+                let x=confirm("Are you sure want to delete this item?");
+                if(x){
+                    alert("Item deleted.");
+                }
+                else{
+                    alert("Item not deleted.");
+                }
+            }
+        </script>
+    </body>
+</html>
